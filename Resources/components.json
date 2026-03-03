@@ -1,0 +1,192 @@
+﻿{
+  "Processors": [
+    {
+      "Name": "Intel Core i9-13900K",
+      "Price": 600.0,
+      "ImageSrc": "Resources/Images/p1.jpg",
+      "Cores": 24,
+      "Frequency": 3.0,
+      "NumberOfStreams": 32,
+      "Socket": "LGA1700"
+    },
+    {
+      "Name": "AMD Ryzen 9 7950X",
+      "Price": 700.0,
+      "ImageSrc": "Resources/Images/p2.jpg",
+      "Cores": 16,
+      "Frequency": 4.5,
+      "NumberOfStreams": 32,
+      "Socket": "AM5"
+    },
+    {
+      "Name": "Intel Core i5-13600KF",
+      "Price": 320.0,
+      "ImageSrc": "Resources/Images/p3.jpg",
+      "Cores": 14,
+      "Frequency": 3.5,
+      "NumberOfStreams": 20,
+      "Socket": "LGA1700"
+    },
+    {
+      "Name": "AMD Ryzen 7 7700X",
+      "Price": 400.0,
+      "ImageSrc": "Resources/Images/p4.jpg",
+      "Cores": 8,
+      "Frequency": 4.5,
+      "NumberOfStreams": 16,
+      "Socket": "AM5"
+    },
+    {
+      "Name": "Intel Core i3-13100",
+      "Price": 150.0,
+      "ImageSrc": "Resources/Images/p5.jpg",
+      "Cores": 4,
+      "Frequency": 3.4,
+      "NumberOfStreams": 8,
+      "Socket": "LGA1700"
+    }
+  ],
+  "Motherboards": [
+    {
+      "Name": "Gigabyte Z790 AORUS Elite",
+      "Price": 250.0,
+      "ImageSrc": "Resources/Images/m1.jpg",
+      "Socket": "LGA1700",
+      "RamType": "DDR5",
+      "RamSlots": 4
+    },
+    {
+      "Name": "ASUS ROG Crosshair X670E",
+      "Price": 600.0,
+      "ImageSrc": "Resources/Images/m2.jpg",
+      "Socket": "AM5",
+      "RamType": "DDR5",
+      "RamSlots": 4
+    },
+    {
+      "Name": "MSI MPG B760 Carbon WiFi",
+      "Price": 220.0,
+      "ImageSrc": "Resources/Images/m3.jpg",
+      "Socket": "LGA1700",
+      "RamType": "DDR5",
+      "RamSlots": 4
+    },
+    {
+      "Name": "ASRock B550 Steel Legend",
+      "Price": 180.0,
+      "ImageSrc": "Resources/Images/m4.jpg",
+      "Socket": "AM4",
+      "RamType": "DDR4",
+      "RamSlots": 4
+    },
+    {
+      "Name": "Gigabyte X570 AORUS Elite",
+      "Price": 200.0,
+      "ImageSrc": "Resources/Images/m5.jpg",
+      "Socket": "AM4",
+      "RamType": "DDR4",
+      "RamSlots": 4
+    }
+  ],
+  "Rams": [
+    {
+      "Name": "Corsair Dominator Platinum RGB 32GB",
+      "Price": 180.0,
+      "ImageSrc": "Resources/Images/r1.jpg",
+      "Memory": 32,
+      "RamType": "DDR5"
+    },
+    {
+      "Name": "G.Skill Trident Z RGB 16GB",
+      "Price": 90.0,
+      "ImageSrc": "Resources/Images/r2.jpg",
+      "Memory": 16,
+      "RamType": "DDR4"
+    },
+    {
+      "Name": "Kingston FURY Beast 16GB",
+      "Price": 80.0,
+      "ImageSrc": "Resources/Images/r3.jpg",
+      "Memory": 16,
+      "RamType": "DDR4"
+    },
+    {
+      "Name": "Crucial Ballistix 32GB",
+      "Price": 160.0,
+      "ImageSrc": "Resources/Images/r4.jpg",
+      "Memory": 32,
+      "RamType": "DDR4"
+    },
+    {
+      "Name": "Patriot Viper Steel 8GB",
+      "Price": 40.0,
+      "ImageSrc": "Resources/Images/r5.jpg",
+      "Memory": 8,
+      "RamType": "DDR4"
+    }
+  ],
+  "GraphicsCards": [
+    {
+      "Name": "NVIDIA GeForce RTX 4090",
+      "Price": 1600.0,
+      "ImageSrc": "Resources/Images/g1.jpg",
+      "Memory": 24
+    },
+    {
+      "Name": "AMD Radeon RX 7900 XTX",
+      "Price": 1000.0,
+      "ImageSrc": "Resources/Images/g2.jpg",
+      "Memory": 24
+    },
+    {
+      "Name": "NVIDIA GeForce RTX 4070 Ti",
+      "Price": 800.0,
+      "ImageSrc": "Resources/Images/g3.jpg",
+      "Memory": 12
+    },
+    {
+      "Name": "AMD Radeon RX 6800 XT",
+      "Price": 600.0,
+      "ImageSrc": "Resources/Images/g4.jpg",
+      "Memory": 16
+    },
+    {
+      "Name": "NVIDIA GeForce GTX 1660 Super",
+      "Price": 250.0,
+      "ImageSrc": "Resources/Images/g5.jpg",
+      "Memory": 6
+    }
+  ],
+  "HardDrives": [
+    {
+      "Name": "Samsung 980 PRO 1TB NVMe SSD",
+      "Price": 120.0,
+      "ImageSrc": "Resources/Images/h1.jpg",
+      "Memory": 1024
+    },
+    {
+      "Name": "Western Digital Black 2TB SSD",
+      "Price": 250.0,
+      "ImageSrc": "Resources/Images/h2.jpg",
+      "Memory": 2048
+    },
+    {
+      "Name": "Seagate FireCuda 520 1TB NVMe",
+      "Price": 150.0,
+      "ImageSrc": "Resources/Images/h3.jpg",
+      "Memory": 1024
+    },
+    {
+      "Name": "Crucial MX500 2TB SSD",
+      "Price": 200.0,
+      "ImageSrc": "Resources/Images/h4.jpg",
+      "Memory": 2048
+    },
+    {
+      "Name": "Kingston NV2 500GB SSD",
+      "Price": 50.0,
+      "ImageSrc": "Resources/Images/h5.jpg",
+      "Memory": 512
+    }
+  ]
+}
